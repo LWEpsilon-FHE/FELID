@@ -17,3 +17,15 @@ Transformer Fine-Tuning over Encrypted Data.
 git clone https://github.com/LWEpsilon-FHE/FELID.git
 cd FELID
 ```
+
+## Citation
+
+```
+@article{zhang2026felid,
+  title={Felid: A Flexible and Efficient Design for Transformer Fine-Tuning over Encrypted Data},
+  author={Zhang, Linru and Sim, Jun Jie and Wang, Xiangning and Zhong, Jiahao and Zhou, Kaiyu and Ye, Huanyi and Zheng, Yongsen and Song, Lushan and Liang, Xiaojian and Liu, Yingting and others},
+  journal={arXiv preprint arXiv:2611.27175},
+  year={2026}
+}
+```
+
